@@ -100,6 +100,6 @@ Third-party attribution: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 @misc{robotera-era0,
   title = {{Era 0: Building Embodied Foundation Models with Large-Scale Heterogeneous Data}},
   author = {{RobotEra Team}},
-  url = {https://github.com/Zheng-Liming/XPolicyLab/tree/feature/era0/policy/Era0}
+  url = {https://huggingface.co/roboterax/Era0-5B-Preview-RoboDojo}
 }
 ```
