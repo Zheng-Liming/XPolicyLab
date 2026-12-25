@@ -80,3 +80,26 @@ The [official SDK summary](EVALUATION_RESULTS.md) reports **Score 44.54 ± 0.91*
 These are partial local results, not official leaderboard scores. See the [RoboDojo leaderboard](https://robodojo-benchmark.com/LeaderBoard) for official results. Current validation evidence: [checks](PREPARATION_CHECKS.md).
 
 Third-party attribution: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Contributions
+
+| Contribution | Contributors |
+| --- | --- |
+| VLM Continual Pretraining | Bo Zhang, Xue Yang, Yuanjiang Cao, Tianbao Zhou |
+| Embodied Data Governance | Yanlong Dong, Tianbao Zhou, Qicheng Bai, Jufei Wang, Xue Yang, Zinan Li |
+| Egocentric Data Pipeline | Qicheng Bai, Jinkua Liu, Bo Zhang, Qinggong Wei, Jufei Wang, Xue Yang, Qingyuan Cai |
+| VLA Pretraining | Tianbao Zhou, Xue Yang, Qinggong Wei, Bo Zhang |
+| Simulation Evaluation | Liming Zheng, Tianbao Zhou, Bo Zhang |
+| Real Robot Evaluation | Jinkua Liu, Yuanjiang Cao, Qinggong Wei, Zinan Li |
+| Writing and Illustration | Bo Zhang, Tianbao Zhou, Qicheng Bai, Jufei Wang, Qinggong Wei, Xue Yang, Yanlong Dong, Liming Zheng, Zinan Li, Yuanjiang Cao |
+| Project Lead | Bo Zhang |
+
+## Citation
+
+```bibtex
+@misc{robotera-era0,
+  title = {{Era 0: Building Embodied Foundation Models with Large-Scale Heterogeneous Data}},
+  author = {{RobotEra Team}},
+  url = {https://github.com/Zheng-Liming/XPolicyLab/tree/feature/era0/policy/Era0}
+}
+```
